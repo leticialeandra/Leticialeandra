@@ -19,7 +19,7 @@
 
 <br clear="both">
 
-<h2 data-importer="text" align="center">Welcome to my GitHub! 👋</h2>
+<h1 data-importer="text" align="center">Welcome to my GitHub! 👋</h1>
 
 ###
 
@@ -31,7 +31,7 @@
 
 <br clear="both">
 
-<p data-importer="text" align="left">📚 Estudante de Análise e Desenvolvimento de Sistemas (ADS) com foco nas áreas de Análise de Dados, Ui/UX e Metodologia Agil <br>Apaixonada por teconologia e estou em constante aprendizado, buscando desenvolver minhas habilidades.</p>
+<p data-importer="text" align="left">- Moro em Santos, SP<br> - Estudante de Análise e Desenvolvimento de Sistemas (ADS) com foco nas áreas de Análise de Dados, Ui/UX e Metodologia Agil <br>- Apaixonada por teconologia e estou em constante aprendizado, buscando desenvolver minhas habilidades.</p>
 
 ###
 
