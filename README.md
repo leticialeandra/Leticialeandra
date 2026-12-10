@@ -33,7 +33,7 @@
 
 ###
 
-<h3 data-importer="text" align="left">🛠️ Linguagem & Ferramentas</h3>
+<h2 data-importer="text" align="left">🛠️ Linguagem & Ferramentas</h2>
 
 ###
 
