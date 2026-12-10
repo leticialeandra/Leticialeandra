@@ -29,19 +29,13 @@
 
 ###
 
-<br clear="both">
-
 <p data-importer="text" align="left">- Moro em Santos, SP<br> - Estudante de Análise e Desenvolvimento de Sistemas (ADS) com foco nas áreas de Análise de Dados, Ui/UX e Metodologia Agil <br>- Apaixonada por teconologia e estou em constante aprendizado, buscando desenvolver minhas habilidades.</p>
 
 ###
 
-<br clear="both">
-
 <h3 data-importer="text" align="left">🛠️ Linguagem & Ferramentas</h3>
 
 ###
-
-<br clear="both">
 
 <div data-importer="techs" align="center">
   <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
@@ -60,9 +54,9 @@
 ###
 
 <picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leticialeandra/leticialeandra/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/leticialeandra/leticialeandra/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/leticialeandra/leticialeandra/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leticialeandra/leticialeandra/pacman-output/galaga-contribution-graph-dark.svg?game=galaga">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/leticialeandra/leticialeandra/pacman-output/galaga-contribution-graph.svg?game=galaga">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/leticialeandra/leticialeandra/pacman-output/galaga-contribution-graph.svg?game=galaga">
 </picture>
 
 ###
